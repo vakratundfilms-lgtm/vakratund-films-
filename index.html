@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vakratund Films — film, advertising, digital and original content production from India.">
+<meta name="theme-color" content="#090909">
+<title>Vakratund Films | Stories That Stay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090909;--panel:#111;--gold:#c8a45d;--gold2:#ead39b;--muted:#aaa39a;--white:#f7f4ed;--line:rgba(200,164,93,.22)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.22em;font-size:11px;font-weight:700}.gold{color:var(--gold)}.serif{font-family:"Cormorant Garamond",serif}.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 22px;border:1px solid var(--gold);color:var(--gold2);font-size:11px;letter-spacing:.16em;text-transform:uppercase;transition:.25s}.btn:hover{background:var(--gold);color:#090909}.btn.fill{background:var(--gold);color:#090909}.btn.fill:hover{background:var(--gold2)}header{position:fixed;z-index:20;top:0;left:0;width:100%;background:rgba(8,8,8,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:62px;height:48px;display:flex;align-items:center;justify-content:center;overflow:hidden}.brand-mark img{width:100%;height:100%;object-fit:contain}.brand-name{font-family:"Cormorant Garamond",serif;font-size:21px;letter-spacing:.12em}.brand-sub{font-size:8px;letter-spacing:.28em;color:var(--gold);margin-top:2px}.navlinks{display:flex;gap:30px;align-items:center}.navlinks a{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:#d2cec6}.navlinks a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--gold);padding:8px 11px;font-size:20px}
+.hero{min-height:760px;height:100vh;max-height:920px;position:relative;display:flex;align-items:center;overflow:hidden;background:linear-gradient(90deg,rgba(5,5,5,.94) 0%,rgba(5,5,5,.72) 48%,rgba(5,5,5,.35) 100%),linear-gradient(0deg,#090909 0%,transparent 28%),url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=2000&q=85') center/cover}.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 40%,transparent,rgba(0,0,0,.35) 65%);pointer-events:none}.hero-content{position:relative;z-index:1;padding-top:70px;max-width:760px}.hero h1{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(58px,8vw,108px);line-height:.91;letter-spacing:-.035em;margin:22px 0}.hero h1 span{color:var(--gold);font-style:italic}.hero p{max-width:510px;color:#c5c0b7;font-size:15px;line-height:1.9;margin:26px 0 34px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.hero-note{position:absolute;z-index:2;right:5%;bottom:70px;color:#c3bba9;font-size:9px;letter-spacing:.25em;text-transform:uppercase;writing-mode:vertical-rl}
+section{padding:110px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px}.section-head h2{font:500 clamp(40px,5vw,64px)/.98 "Cormorant Garamond",serif;margin:13px 0 0}.section-head p{max-width:390px;color:var(--muted);font-size:13px;line-height:1.8;margin:0}
+.intro{background:#0d0d0d}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}.intro-art{min-height:470px;position:relative;background:linear-gradient(0deg,rgba(0,0,0,.2),rgba(0,0,0,.1)),url('https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1100&q=85') center/cover}.intro-art:before{content:"";position:absolute;inset:18px;border:1px solid rgba(200,164,93,.6)}.intro-art .stamp{position:absolute;bottom:35px;left:35px;background:rgba(8,8,8,.86);padding:18px 22px;color:var(--gold);font:italic 26px "Cormorant Garamond",serif}.intro-copy h2{font:500 clamp(42px,5vw,62px)/.98 "Cormorant Garamond",serif;margin:16px 0 24px}.intro-copy p{color:var(--muted);font-size:14px;line-height:1.95}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}.stat strong{display:block;color:var(--gold);font:500 35px "Cormorant Garamond",serif}.stat span{font-size:9px;color:#aaa;text-transform:uppercase;letter-spacing:.13em}
+.services{background:#090909}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.service{min-height:250px;padding:30px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:.3s}.service:hover{background:#15130f}.service-num{color:var(--gold);font:italic 18px "Cormorant Garamond",serif}.service h3{font:500 27px "Cormorant Garamond",serif;margin:34px 0 12px}.service p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+.work{background:#0d0d0d}.work-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}.work-card{position:relative;min-height:300px;overflow:hidden;background:#171717}.work-card.tall{grid-row:span 2;min-height:620px}.work-card img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;filter:brightness(.66);transition:transform .7s,filter .7s}.work-card:hover img{transform:scale(1.05);filter:brightness(.82)}.work-card:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.88))}.work-info{position:absolute;z-index:1;bottom:28px;left:30px;right:25px}.work-info small{color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:9px}.work-info h3{font:500 34px "Cormorant Garamond",serif;margin:7px 0}
+.philosophy{background:linear-gradient(90deg,rgba(8,8,8,.94),rgba(8,8,8,.83)),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85') center/cover fixed;text-align:center}.philosophy blockquote{max-width:850px;margin:25px auto 30px;font:400 clamp(36px,5.5vw,66px)/1.08 "Cormorant Garamond",serif}.philosophy blockquote span{color:var(--gold);font-style:italic}.philosophy p{color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.contact{background:#0b0b0b}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:10%}.contact h2{font:500 clamp(48px,6vw,72px)/.94 "Cormorant Garamond",serif;margin:16px 0 25px}.contact p{color:var(--muted);font-size:13px;line-height:1.9}.contact-details{margin-top:35px;display:grid;gap:17px}.contact-item small{display:block;color:var(--gold);font-size:9px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:5px}.contact-item span{font-size:14px;color:#e8e2d7}.form{padding:34px;background:#121212;border:1px solid var(--line)}.form label{display:block;color:#b9b2a7;font-size:10px;text-transform:uppercase;letter-spacing:.14em;margin:0 0 9px}.form input,.form textarea{width:100%;background:#0b0b0b;border:1px solid #30291d;color:white;padding:14px;margin-bottom:20px;font:13px "DM Sans",sans-serif;outline:none}.form input:focus,.form textarea:focus{border-color:var(--gold)}.form textarea{min-height:110px;resize:vertical}.form button{width:100%;cursor:pointer}
+footer{padding:28px 0;border-top:1px solid rgba(255,255,255,.08);background:#070707}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;color:#827d74;font-size:10px}.footer-row strong{color:var(--gold);font-weight:500;letter-spacing:.15em}
+@media(max-width:850px){.navlinks{display:none;position:absolute;top:82px;left:0;right:0;background:#0b0b0b;padding:25px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.hero{min-height:690px}.intro-grid,.contact-grid{grid-template-columns:1fr;gap:45px}.intro-art{min-height:380px}.service-grid{grid-template-columns:repeat(2,1fr)}.work-grid{grid-template-columns:1fr 1fr}.work-card.tall{min-height:500px}.section-head{display:block}.section-head p{margin-top:20px}}
+@media(max-width:560px){nav{height:72px}.navlinks{top:72px}.brand-name{font-size:18px}.hero{height:auto;min-height:720px;background-position:60% center}.hero-content{padding-top:95px}.hero h1{font-size:65px}.hero-note{display:none}section{padding:78px 0}.service-grid{grid-template-columns:1fr}.service{min-height:205px}.service h3{margin-top:22px}.work-grid{grid-template-columns:1fr}.work-card,.work-card.tall{grid-row:auto;min-height:330px}.work-card.tall{min-height:430px}.stats{gap:8px}.stat strong{font-size:29px}.stat span{font-size:8px}.form{padding:24px}.footer-row{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home" aria-label="Vakratund Films home"><div class="brand-mark"><img src="vakratund-logo.jpg" alt="Vakratund Films logo"></div><div><div class="brand-name">VAKRATUND FILMS</div><div class="brand-sub">STORIES THAT STAY</div></div></a>
+<div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#contact">Contact</a></div>
+<button class="menu" id="menu" aria-label="Open navigation">☰</button>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-content">
+<div class="eyebrow">Independent production • India</div>
+<h1>We create<br><span>what stays.</span></h1>
+<p>From powerful advertising films to original stories for the screen, Vakratund Films brings ideas to life with imagination, craft and a deep understanding of audiences.</p>
+<div class="hero-actions"><a class="btn fill" href="#work">Explore our work <span>↗</span></a><a class="btn" href="#contact">Start a conversation <span>→</span></a></div>
+</div></div><div class="hero-note">Ideas • Stories • Moving Images</div></section>
+
+<section class="intro" id="about"><div class="wrap intro-grid"><div class="intro-art"><div class="stamp">The art of telling stories.</div></div><div class="intro-copy">
+<div class="eyebrow">Who we are</div><h2>Rooted in craft.<br><span class="gold">Driven by ideas.</span></h2>
+<p>Vakratund Films is an India-focused production house working across advertising, films, web series and music. We believe memorable work begins with a strong idea — then comes the right storytelling, thoughtful execution and uncompromising production craft.</p>
+<p>With a decade of industry experience, our journey has grown from the ground up: learning every part of production and bringing that understanding to every project we take on.</p>
+<div class="stats"><div class="stat"><strong>10+</strong><span>Years in the industry</span></div><div class="stat"><strong>500+</strong><span>Ad films produced*</span></div><div class="stat"><strong>360°</strong><span>Creative execution</span></div></div>
+<p style="font-size:10px;margin-top:12px">*Company portfolio figure; update if required before publishing.</p>
+</div></div></section>
+
+<section class="services" id="services"><div class="wrap"><div class="section-head"><div><div class="eyebrow">What we do</div><h2>Ideas into <span class="gold">impact.</span></h2></div><p>End-to-end creative and production capabilities, built to take a story from its first spark to the final frame.</p></div>
+<div class="service-grid">
+<div class="service"><div class="service-num">01 /</div><h3>Advertising Films</h3><p>Brand films, commercials and campaign content across categories, crafted to connect with audiences.</p></div>
+<div class="service"><div class="service-num">02 /</div><h3>Films & Series</h3><p>Feature films, regional cinema and web series driven by fresh concepts and authentic storytelling.</p></div>
+<div class="service"><div class="service-num">03 /</div><h3>Music & Videos</h3><p>Music albums, music videos and visual experiences with a distinct creative identity.</p></div>
+<div class="service"><div class="service-num">04 /</div><h3>Creative Development</h3><p>Concept development, scripting, creative strategy and production planning from the ground up.</p></div>
+</div></div></section>
+
+<section class="work" id="work"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Selected capabilities</div><h2>Made to be <span class="gold">remembered.</span></h2></div><p>A glimpse into the worlds we create. Replace these illustrative panels with your actual film posters, campaign stills and showreel.</p></div>
+<div class="work-grid">
+<div class="work-card tall"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=85" alt="Cinema camera on a film set"><div class="work-info"><small>01 / Cinema & storytelling</small><h3>Films that move you.</h3></div></div>
+<div class="work-card"><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1000&q=85" alt="Professional camera production"><div class="work-info"><small>02 / Brand communication</small><h3>Advertising with intent.</h3></div></div>
+<div class="work-card"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1000&q=85" alt="Musician performing on stage"><div class="work-info"><small>03 / Music & culture</small><h3>Sounds become stories.</h3></div></div>
+</div></div></section>
+
+<section class="philosophy"><div class="wrap"><div class="eyebrow">Our philosophy</div><blockquote>“A powerful idea can travel further than a familiar <span>face.</span>”</blockquote><p>Concept first. Craft always. Audience at the heart.</p></div></section>
+
+<section class="contact" id="contact"><div class="wrap contact-grid"><div><div class="eyebrow">Let's create something</div><h2>Have a story<br>to <span class="gold">tell?</span></h2><p>Whether you have a brief, an early-stage idea or a project ready to go into production, we'd love to hear from you.</p>
+<div class="contact-details"><div class="contact-item"><small>Company</small><span>Vakratund Films</span></div><div class="contact-item"><small>Based in</small><span>Mumbai, India</span></div><div class="contact-item"><small>Email</small><span>vakratundfilms@gmail.com</span></div><div class="contact-item"><small>Phone / WhatsApp</small><span>+91 82912 08381</span></div></div>
+</div>
+<form class="form" id="contactForm"><label for="name">Your name</label><input id="name" name="name" placeholder="Name" required><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required><label for="message">Tell us about your project</label><textarea id="message" name="message" placeholder="A few words about your idea..." required></textarea><button class="btn fill" type="submit">Prepare inquiry <span>↗</span></button><p style="font-size:10px;margin:14px 0 0">This demo form opens an email draft. Your inquiry will open in your email app addressed to vakratundfilms@gmail.com.</p></form>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><div><strong>VAKRATUND FILMS</strong> &nbsp; © <span id="year"></span> All rights reserved.</div><div>Made with purpose in India.</div></div></footer>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('contactForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const name=document.getElementById('name').value.trim(),email=document.getElementById('email').value.trim(),message=document.getElementById('message').value.trim();
+ const subject=encodeURIComponent('Project inquiry — Vakratund Films');
+ const body=encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nProject details:\n${message}`);
+ // Replace the address below with the company's real contact email before publishing.
+ window.location.href=`mailto:vakratundfilms@gmail.com?subject=${subject}&body=${body}`;
+});
+</script>
+</body></html>

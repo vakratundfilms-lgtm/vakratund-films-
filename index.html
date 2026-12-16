@@ -308,6 +308,13 @@ That hands-on experience gives him a practical understanding of every stage of b
 </div></section>
 </main>
 <footer><div class="wrap footer-row"><div><strong>VAKRATUND FILMS</strong> &nbsp; © <span id="year"></span> All rights reserved.</div><div>Made with purpose in India.</div></div></footer>
+ <div class="video-modal" id="videoModal">
+  <div class="video-modal-content">
+    <button class="video-close" id="videoClose">✕ Close</button>
+    <iframe id="videoFrame" src="" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+  </div>
+</div>
+
 <script>
 const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
 menu.addEventListener('click',()=>links.classList.toggle('open'));

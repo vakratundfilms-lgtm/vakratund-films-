@@ -61,45 +61,134 @@ footer{text-align:center;padding:28px;color:#777;font-size:11px;border-top:1px s
   <h2>Automobile Campaigns</h2>
   <p class="note">Automotive films and campaigns produced by Vakratund Films.</p>
 
-  <div class="category-grid">
-    <a class="category" href="#">
-      <div class="number">01 / AUTOMOBILE</div>
-      <h2>Hyundai</h2>
-      <p>Automotive Campaign</p>
-      <div class="arrow">↗</div>
-    </a>
-    <a class="category" href="#">
-      <div class="number">02 / AUTOMOBILE</div>
-      <h2>Tata Motors</h2>
-      <p>Tata Altroz Campaign</p>
-      <div class="arrow">↗</div>
-    </a>
-    <a class="category" href="#">
-      <div class="number">03 / AUTOMOBILE</div>
-      <h2>Suzuki</h2>
-      <p>Automotive Campaign</p>
-      <div class="arrow">↗</div>
-    </a>
-    <a class="category" href="#">
-      <div class="number">04 / AUTOMOBILE</div>
-      <h2>Mahindra</h2>
-      <p>Automotive Campaign</p>
-      <div class="arrow">↗</div>
-    </a>
-    <a class="category" href="#">
-      <div class="number">05 / AUTOMOBILE</div>
-      <h2>Honda</h2>
-      <p>Honda City, Amaze & Elevate</p>
-      <div class="arrow">↗</div>
-    </a>
-    <a class="category" href="#">
-      <div class="number">06 / AUTOMOBILE</div>
-      <h2>Maruti Suzuki</h2>
-      <p>Maruti Suzuki Arena</p>
-      <div class="arrow">↗</div>
-    </a>
+  <style>
+    .auto-projects {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 30px;
+    }
+    .auto-project {
+      background: #111;
+      border: 1px solid #ffffff25;
+      padding: 14px;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .auto-project iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 0;
+      display: block;
+      background: #000;
+    }
+    .auto-project h3 {
+      color: #d8b56d;
+      font-size: 18px;
+      margin: 14px 0 8px;
+    }
+    .auto-project p {
+      color: #aaa;
+      font-size: 12px;
+      letter-spacing: 1px;
+      margin: 0;
+    }
+    @media(max-width: 700px) {
+      .auto-projects {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <div class="auto-projects">
+
+    <div class="auto-project">
+      <iframe src="https://www.youtube.com/embed/T_21lCsE-RY" title="Tata Altroz DCA - The Golden Standard" allowfullscreen loading="lazy"></iframe>
+      <h3>Tata Altroz DCA</h3>
+      <p>THE GOLDEN STANDARD OF AUTOMATICS</p>
+      <p>LINE PRODUCTION BY VAKRATUND FILMS</p>
+    </div>
+
+    <div class="auto-project">
+      <iframe src="https://www.youtube.com/embed/43XEMLpiNtA" title="Tata Altroz DCA Official TVC" allowfullscreen loading="lazy"></iframe>
+      <h3>Tata Altroz DCA</h3>
+      <p>OFFICIAL TVC</p>
+      <p>LINE PRODUCTION BY VAKRATUND FILMS</p>
+    </div>
+
+    <div class="auto-project">
+      <iframe src="https://www.youtube.com/embed/a6_aXQjXBzA" title="Suzuki Access 125 Commercial" allowfullscreen loading="lazy"></iframe>
+      <h3>Suzuki Access 125</h3>
+      <p>COMMERCIAL</p>
+      <p>LINE PRODUCTION BY VAKRATUND FILMS</p>
+    </div>
+
+    <div class="auto-project">
+      <iframe src="https://www.youtube.com/embed/7t-S8sdZvlY" title="Suzuki Burgman 125 Commercial" allowfullscreen loading="lazy"></iframe>
+      <h3>Suzuki Burgman 125</h3>
+      <p>COMMERCIAL</p>
+      <p>LINE PRODUCTION BY VAKRATUND FILMS</p>
+    </div>
+
+    <div class="auto-project">
+      <iframe src="https://www.youtube.com/embed/xYtndXd0P68" title="Suzuki Access 125 Commercial 2" allowfullscreen loading="lazy"></iframe>
+      <h3>Suzuki Access 125</h3>
+      <p>COMMERCIAL</p>
+      <p>LINE PRODUCTION BY VAKRATUND FILMS</p>
+    </div>
+
+    <div class="auto-project">
+      <iframe src="https://www.youtube.com/embed/JtZq9t5Ijxg" title="Mahindra Truck and Bus - Sky Is The Limit" allowfullscreen loading="lazy"></iframe>
+      <h3>Mahindra Truck &amp; Bus</h3>
+      <p>SKY IS THE LIMIT!</p>
+      <p>LINE PRODUCTION BY VAKRATUND FILMS</p>
+    </div>
+
+    <div class="auto-project">
+      <iframe src="https://www.instagram.com/reel/DZbzVjvzEb2/embed" title="Hyundai Latest Work 1" allowfullscreen loading="lazy"></iframe>
+      <h3>Hyundai</h3>
+      <p>LATEST CAMPAIGN 01</p>
+      <p>LINE PRODUCTION BY VAKRATUND FILMS</p>
+    </div>
+
+    <div class="auto-project">
+      <iframe src="https://www.instagram.com/reel/DZhOiS7IFK3/embed" title="Hyundai Latest Work 2" allowfullscreen loading="lazy"></iframe>
+      <h3>Hyundai</h3>
+      <p>LATEST CAMPAIGN 02</p>
+      <p>LINE PRODUCTION BY VAKRATUND FILMS</p>
+    </div>
+
+    <div class="auto-project">
+      <iframe src="https://www.instagram.com/reel/DZhOwIjohdH/embed" title="Hyundai Latest Work 3" allowfullscreen loading="lazy"></iframe>
+      <h3>Hyundai</h3>
+      <p>LATEST CAMPAIGN 03</p>
+      <p>LINE PRODUCTION BY VAKRATUND FILMS</p>
+    </div>
+
+    <div class="auto-project">
+      <iframe src="https://www.instagram.com/reel/DZhPAwwo8R6/embed" title="Hyundai Latest Work 4" allowfullscreen loading="lazy"></iframe>
+      <h3>Hyundai</h3>
+      <p>LATEST CAMPAIGN 04</p>
+      <p>LINE PRODUCTION BY VAKRATUND FILMS</p>
+    </div>
+
+    <div class="auto-project">
+      <iframe src="https://www.instagram.com/reel/DZhvr3MIZf9/embed" title="Hyundai Latest Work 5" allowfullscreen loading="lazy"></iframe>
+      <h3>Hyundai</h3>
+      <p>LATEST CAMPAIGN 05</p>
+      <p>LINE PRODUCTION BY VAKRATUND FILMS</p>
+    </div>
+
+    <div class="auto-project">
+      <iframe src="https://www.instagram.com/reel/DZmlU3cILL9/embed" title="Hyundai Latest Work 6" allowfullscreen loading="lazy"></iframe>
+      <h3>Hyundai</h3>
+      <p>LATEST CAMPAIGN 06</p>
+      <p>LINE PRODUCTION BY VAKRATUND FILMS</p>
+    </div>
+
   </div>
 </section>
+
 
 <section class="ad-section" id="fmcg">
   <div class="eyebrow">CATEGORY 02</div>

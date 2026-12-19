@@ -3,91 +3,198 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090909">
-<title>Vakratund Films | Our Portfolio</title>
+<title>Vakratund Films | Production House</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at 15% 10%,rgba(20,91,91,.38),transparent 42%),radial-gradient(ellipse at 85% 85%,rgba(181,139,75,.16),transparent 38%),linear-gradient(135deg,#071a22 0%,#0b2630 48%,#101820 100%);color:#f7f4ed;font-family:'DM Sans',sans-serif}
-header{padding:28px 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff20}
-.brand{display:flex;align-items:center;gap:14px}
-.brand img{width:65px;height:55px;object-fit:contain}
-.brand-name{font-size:19px;letter-spacing:2px;font-weight:700}
-.brand-sub{font-size:10px;color:#c8a45d;letter-spacing:3px;margin-top:5px}
-.top-label{font-size:11px;letter-spacing:3px;color:#c8a45d}
-main{max-width:1250px;margin:auto;padding:65px 7% 90px}
-.eyebrow{color:#c8a45d;font-size:11px;letter-spacing:4px;margin-bottom:16px}
-h1{font-family:'Cormorant Garamond',serif;font-size:clamp(48px,8vw,86px);font-weight:500;line-height:.98;margin:0 0 20px}
-.intro{color:#aaa39a;font-size:14px;line-height:1.8;max-width:560px;margin-bottom:48px}
-.portfolio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.portfolio-card{min-height:210px;border:1px solid #ffffff25;background:linear-gradient(135deg,#191919,#0d0d0d);padding:28px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:#f7f4ed;transition:.25s}
-.portfolio-card:hover{border-color:#c8a45d;transform:translateY(-4px);background:#17130d}
-.card-number{font-size:12px;color:#c8a45d;letter-spacing:2px}
-.card-title{font-family:'Cormorant Garamond',serif;font-size:35px}
-.card-bottom{display:flex;justify-content:space-between;align-items:center;color:#aaa39a;font-size:12px}
-.arrow{font-size:24px;color:#c8a45d}
-footer{border-top:1px solid #ffffff20;text-align:center;padding:25px;color:#777;font-size:11px;letter-spacing:2px}
-@media(max-width:650px){
-header{padding:20px 6%}
-.brand img{width:48px;height:45px}
-.brand-name{font-size:15px}
-.top-label{font-size:9px}
-main{padding:50px 6% 65px}
-.portfolio-grid{grid-template-columns:1fr}
-.portfolio-card{min-height:175px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#06151c;color:#f7f0da;font-family:'DM Sans',sans-serif}
+a{text-decoration:none;color:inherit}
+
+header{
+min-height:82px;padding:15px 4%;
+display:flex;align-items:center;justify-content:space-between;
+gap:20px;background:rgba(3,12,18,.92);
+border-bottom:1px solid #ffffff20;position:relative;z-index:10
+}
+.logo{font-family:'Cormorant Garamond',serif;font-size:27px;color:#e7b45c;font-weight:700;line-height:1}
+.logo small{display:block;font-family:'DM Sans',sans-serif;font-size:9px;letter-spacing:5px;text-align:center}
+nav{display:flex;align-items:center;gap:23px;font-size:13px}
+nav a:hover{color:#e8b65e}
+.contact-btn{border:1px solid #d99b38;border-radius:30px;padding:11px 19px;color:#f2bd5b}
+
+.hero{
+min-height:650px;padding:105px 6% 70px;position:relative;overflow:hidden;
+background:
+linear-gradient(90deg,rgba(3,12,19,.96),rgba(3,12,19,.58),rgba(3,12,19,.12)),
+url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=2000&q=85') center/cover
+}
+.hero-content{max-width:610px;position:relative;z-index:1}
+.eyebrow{font-size:11px;letter-spacing:6px;color:#e5b45c;margin-bottom:22px}
+h1,h2{font-family:'Cormorant Garamond',serif}
+.hero h1{font-size:clamp(52px,8vw,86px);line-height:.98;margin-bottom:20px}
+.tagline{font-size:19px;letter-spacing:4px;color:#e8b65e;margin-bottom:22px}
+.hero p{font-size:14px;line-height:1.8;color:#e0e0df;max-width:450px}
+.actions{display:flex;gap:24px;align-items:center;margin-top:30px;flex-wrap:wrap}
+.gold-btn{background:linear-gradient(120deg,#f4c56c,#c88625);color:#17120a;padding:14px 23px;border-radius:30px;font-size:13px;font-weight:700}
+.showreel{color:#f4d18d;font-size:14px}
+
+.categories{padding:30px 4%;background:#07151d}
+.category-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:12px}
+.category{text-align:center;padding:18px 8px;border-right:1px solid #ffffff18;transition:.3s}
+.category:hover{background:#ffffff0b;transform:translateY(-5px)}
+.symbol{font-size:29px;color:#e8b65e;margin-bottom:10px}
+.category h3{font-size:12px;font-weight:500;line-height:1.5}
+
+.section{padding:75px 5%}
+.section-label{font-size:10px;letter-spacing:5px;color:#e5b45c;margin-bottom:15px}
+.section h2{font-size:48px;line-height:1.05;margin-bottom:20px}
+.featured{background:linear-gradient(120deg,#101a20,#07131a)}
+.featured-grid{display:grid;grid-template-columns:1fr 2.4fr;gap:30px;align-items:center}
+.feature-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feature-card{min-height:260px;border:1px solid #ffffff20;border-radius:12px;overflow:hidden;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;background-size:cover;background-position:center}
+.feature-card:nth-child(1){background-image:linear-gradient(0deg,#03090ee8,transparent 75%),url('https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=700&q=80')}
+.feature-card:nth-child(2){background-image:linear-gradient(0deg,#03090ee8,transparent 75%),url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=80')}
+.feature-card:nth-child(3){background-image:linear-gradient(0deg,#03090ee8,transparent 75%),url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80')}
+.feature-card h3{font-family:'Cormorant Garamond',serif;font-size:25px}
+.feature-card p{font-size:12px;color:#e4bd78;margin-top:5px}
+
+.approach{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;background:linear-gradient(90deg,#07131a,#101d25)}
+.approach-image{min-height:330px;background:url('https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1000&q=80') center/cover;border-radius:8px}
+.approach p{font-size:14px;line-height:1.9;color:#c6cbd0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);background:#100f0e;padding:30px 4%;text-align:center}
+.stat{border-right:1px solid #ffffff22;padding:15px}
+.stat strong{display:block;font-family:'Cormorant Garamond',serif;font-size:35px;color:#e9b65c}
+.stat span{font-size:12px}
+
+.industries{text-align:center;background:linear-gradient(120deg,#101a20,#07131a)}
+.industry-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:15px;margin-top:35px}
+.industry{padding:20px 8px;border-right:1px solid #ffffff18}
+.industry b{display:block;font-size:29px;color:#e7b45c;margin-bottom:12px}
+.industry span{font-size:13px}
+
+footer{padding:35px 5%;background:#030c12;text-align:center;color:#c6c3bc;font-size:12px;line-height:2}
+footer strong{color:#e7b45c}
+
+@media(max-width:900px){
+nav{gap:10px;font-size:11px}
+.category-grid{grid-template-columns:repeat(4,1fr)}
+.featured-grid{grid-template-columns:1fr}
+.industry-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:600px){
+header{padding:15px 4%;align-items:flex-start;flex-direction:column}
+nav{flex-wrap:wrap;gap:13px}
+.hero{padding:90px 7% 65px;min-height:570px}
+.hero h1{font-size:54px}
+.categories{padding:20px 3%}
+.category-grid{grid-template-columns:repeat(2,1fr)}
+.feature-cards{grid-template-columns:1fr}
+.section{padding:55px 6%}
+.section h2{font-size:39px}
+.approach{grid-template-columns:1fr}
+.stats{grid-template-columns:repeat(2,1fr)}
+.industry-grid{grid-template-columns:repeat(2,1fr)}
 }
 </style>
 </head>
+
 <body>
+
 <header>
-  <div class="brand">
-    <img src="vakratund-logo.jpg" alt="Vakratund Films Logo">
-    <div>
-      <div class="brand-name">VAKRATUND FILMS</div>
-      <div class="brand-sub">PRODUCTION HOUSE</div>
-    </div>
-  </div>
-  <div class="top-label">OUR PORTFOLIO</div>
+<a href="index.html" class="logo">Vakratund <small>F I L M S</small></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="#about">About</a>
+<a href="#work">Our Work</a>
+<a href="#services">Services</a>
+<a href="#clients">Clients</a>
+<a href="#team">Team</a>
+<a href="#contact">Contact</a>
+<a href="#contact" class="contact-btn">Get in Touch →</a>
+</nav>
 </header>
 
-<main>
-  <div class="eyebrow">CREATIVITY • STORIES • PRODUCTION</div>
-  <h1>Our<br>Portfolio.</h1>
-  <p class="intro">Explore our work across advertising, films, music, print campaigns and behind-the-scenes productions.</p>
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">A CREATIVE PRODUCTION HOUSE</div>
+<h1>Vakratund Films</h1>
+<div class="tagline">CONCEPT | STORY | PRODUCTION</div>
+<p>An independent production house creating original, concept-driven content for Advertising, Films, Web Series, Music & Brands across India and global markets.</p>
+<div class="actions">
+<a class="gold-btn" href="#services">Explore Our Work →</a>
+<a class="showreel" href="#work">▶ &nbsp; Showreel</a>
+</div>
+</div>
+</section>
 
-  <div class="portfolio-grid">
-    <a class="portfolio-card" href="advertising.html">
-      <span class="card-number">01 / ADVERTISING</span>
-      <span class="card-title">Advertising Films</span>
-      <span class="card-bottom">Explore our campaigns <span class="arrow">↗</span></span>
-    </a>
+<section class="categories" id="services">
+<div class="category-grid">
+<a class="category" href="advertising.html"><div class="symbol">▧</div><h3>Advertising<br>Films</h3></a>
+<a class="category" href="feature-films.html"><div class="symbol">◎</div><h3>Feature<br>Films</h3></a>
+<a class="category" href="web-series.html"><div class="symbol">▷</div><h3>Web<br>Series</h3></a>
+<a class="category" href="music-albums.html"><div class="symbol">♫</div><h3>Music<br>Albums</h3></a>
+<a class="category" href="print-shoots.html"><div class="symbol">▣</div><h3>Print<br>Campaigns</h3></a>
+<a class="category" href="corporate-films.html"><div class="symbol">♧</div><h3>Corporate<br>Films</h3></a>
+<a class="category" href="promo-talk-shows.html"><div class="symbol">🎬</div><h3>Promo &<br>Talk Shows</h3></a>
+</div>
+</section>
 
-    <a class="portfolio-card" href="films-web-series.html">
-      <span class="card-number">02 / FILMS</span>
-      <span class="card-title">Films & Web Series</span>
-      <span class="card-bottom">Explore our stories <span class="arrow">↗</span></span>
-    </a>
+<section class="section featured" id="work">
+<div class="featured-grid">
+<div>
+<div class="section-label">FEATURED WORK</div>
+<h2>Campaigns &<br>Productions</h2>
+<p style="font-size:13px;line-height:1.8;color:#c7c7c7;margin:18px 0">A curated selection of our recent work across brands, films, series and music.</p>
+<a class="gold-btn" href="advertising.html">View All Projects →</a>
+</div>
+<div class="feature-cards">
+<a class="feature-card" href="advertising.html"><h3>Hyundai</h3><p>Advertising Film</p></a>
+<a class="feature-card" href="print-shoots.html"><h3>Max Fashion</h3><p>Brand Campaign</p></a>
+<a class="feature-card" href="films-web-series.html"><h3>Web Series</h3><p>Original IP</p></a>
+</div>
+</div>
+</section>
 
-    <a class="portfolio-card" href="music-albums.html">
-      <span class="card-number">03 / MUSIC</span>
-      <span class="card-title">Music Albums</span>
-      <span class="card-bottom">Explore our music <span class="arrow">↗</span></span>
-    </a>
+<section class="section approach" id="about">
+<div class="approach-image"></div>
+<div>
+<div class="section-label">OUR APPROACH</div>
+<h2>Stories Beyond<br>The Conventional</h2>
+<p>We craft original, rooted and unconventional stories that connect with real audiences — from India's heartland to global platforms.</p>
+</div>
+</section>
 
-    <a class="portfolio-card" href="print-shoots.html">
-      <span class="card-number">04 / PRINT</span>
-      <span class="card-title">Print Shoots</span>
-      <span class="card-bottom">Explore our campaigns <span class="arrow">↗</span></span>
-    </a>
+<section class="stats" id="clients">
+<div class="stat"><strong>500+</strong><span>Advertising Films</span></div>
+<div class="stat"><strong>50+</strong><span>Films & Web Series</span></div>
+<div class="stat"><strong>50+</strong><span>Music Albums</span></div>
+<div class="stat"><strong>50+</strong><span>Brands</span></div>
+<div class="stat"><strong>Pan-India</strong><span>& Regional Markets</span></div>
+</section>
 
-    <a class="portfolio-card" href="bts.html">
-      <span class="card-number">05 / BTS</span>
-      <span class="card-title">Behind The Scenes</span>
-      <span class="card-bottom">Go behind the camera <span class="arrow">↗</span></span>
-    </a>
-  </div>
-</main>
+<section class="section industries">
+<div class="section-label">INDUSTRIES WE WORK WITH</div>
+<h2>Across Segments & Markets</h2>
+<div class="industry-grid">
+<div class="industry"><b>🚘</b><span>Automobile</span></div>
+<div class="industry"><b>♧</b><span>Fashion</span></div>
+<div class="industry"><b>✧</b><span>Beauty</span></div>
+<div class="industry"><b>▣</b><span>FMCG</span></div>
+<div class="industry"><b>▤</b><span>Electronics</span></div>
+<div class="industry"><b>▥</b><span>Corporate</span></div>
+</div>
+</section>
 
-<footer>VAKRATUND FILMS © ALL RIGHTS RESERVED</footer>
+<footer id="contact">
+<div id="team"><strong>VAKRATUND FILMS | PRODUCTION HOUSE</strong></div>
+<div>Concept | Story | Production</div>
+<div>© 2026 Vakratund Films. All Rights Reserved.</div>
+<div>Contact us for collaborations and projects.</div>
+</footer>
+
 </body>
 </html>
+

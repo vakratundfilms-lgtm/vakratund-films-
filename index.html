@@ -192,6 +192,72 @@ footer{padding:35px 0;border-top:1px solid var(--line);background:#06151b}
   margin-top:7px;
 }
 
+/* PREMIUM BLACK & GOLD THEME */
+:root{
+  --bg:#050505;
+  --panel:#101010;
+  --gold:#d6a83c;
+  --gold-light:#ffe08a;
+  --white:#f7f4ed;
+  --muted:#c5c0b5;
+}
+
+body{
+  background:
+    radial-gradient(ellipse at 15% 15%,rgba(190,125,20,.16),transparent 40%),
+    radial-gradient(ellipse at 85% 80%,rgba(130,75,10,.12),transparent 40%),
+    linear-gradient(135deg,#050505,#101010 55%,#050505);
+  color:var(--white);
+}
+
+header{
+  background:rgba(5,5,5,.96);
+  border-bottom:1px solid rgba(214,168,60,.45);
+  box-shadow:0 5px 25px rgba(0,0,0,.6);
+}
+
+.logo-text{
+  font-size:34px;
+  font-weight:800;
+  color:var(--gold-light);
+  text-shadow:0 0 14px rgba(243,198,107,.35);
+}
+
+.logo-mark{
+  width:85px;
+  height:85px;
+}
+
+.category{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(135deg,#17130c,#080808 70%);
+  border:1px solid rgba(214,168,60,.65);
+  border-radius:16px;
+  box-shadow:0 5px 20px rgba(0,0,0,.45);
+  transition:all .35s ease;
+}
+
+.category:hover{
+  transform:translateY(-7px);
+  border-color:var(--gold-light);
+  box-shadow:
+    0 0 12px rgba(255,190,55,.5),
+    0 12px 30px rgba(0,0,0,.7);
+}
+
+.category svg{
+  filter:drop-shadow(0 0 8px rgba(255,190,55,.8));
+  stroke:var(--gold-light);
+}
+
+.category h3{
+  color:#fff;
+}
+
+.category span{
+  color:var(--gold-light);
+}
 
 </style>
 </head>

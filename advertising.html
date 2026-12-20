@@ -1241,5 +1241,258 @@ footer{text-align:center;padding:28px;color:#777;font-size:11px;border-top:1px s
 </section>
 </main>
 <footer>© VAKRATUND FILMS · STORIES THAT STAY</footer>
+<style id="premium-gold-theme">
+  /* =====================================
+   VAKRATUND FILMS
+   PREMIUM BLACK & GOLD THEME
+===================================== */
+
+:root {
+  --gold: #e8ad35;
+  --gold-light: #ffdc78;
+  --black: #050505;
+  --panel: #101010;
+  --white: #f7f2e8;
+  --muted: #c4bcae;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0 !important;
+  background:
+    radial-gradient(ellipse at 15% 10%, rgba(143, 91, 20, .16), transparent 42%),
+    radial-gradient(ellipse at 85% 85%, rgba(181, 139, 75, .13), transparent 38%),
+    linear-gradient(135deg, #050505 0%, #11100d 55%, #050505 100%) !important;
+  color: var(--white) !important;
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+  background: rgba(0, 0, 0, .97) !important;
+  border-bottom: 1px solid rgba(232, 173, 53, .55) !important;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, .5);
+}
+
+.brand {
+  color: var(--gold-light) !important;
+  letter-spacing: 2px;
+}
+
+.brand span {
+  color: var(--gold) !important;
+}
+
+.back {
+  color: var(--gold-light) !important;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.back:hover {
+  color: #fff !important;
+}
+
+/* MAIN PAGE */
+
+main {
+  max-width: 1250px !important;
+  margin: auto !important;
+  padding: 75px 7% !important;
+}
+
+.eyebrow,
+.number {
+  color: var(--gold-light) !important;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+h1, h2, h3 {
+  color: var(--white) !important;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+}
+
+h1 {
+  line-height: 1.05;
+  text-shadow: 0 5px 25px rgba(0, 0, 0, .5);
+}
+
+h2 {
+  color: var(--gold-light) !important;
+}
+
+.intro,
+.note {
+  color: var(--muted) !important;
+}
+
+/* CATEGORY CARDS */
+
+.category-grid {
+  gap: 18px !important;
+  margin-top: 30px !important;
+}
+
+.category {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  padding: 28px !important;
+  min-height: 155px;
+  background:
+    linear-gradient(120deg, rgba(30, 24, 13, .96), rgba(8, 8, 8, .98)) !important;
+  border: 1px solid rgba(232, 173, 53, .65) !important;
+  border-radius: 13px !important;
+  color: var(--white) !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, .4);
+  transition: .35s ease;
+}
+
+.category:hover {
+  border-color: var(--gold-light) !important;
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(232, 173, 53, .2);
+}
+
+.category h2 {
+  color: var(--white) !important;
+  margin: 15px 0 8px !important;
+}
+
+.category p {
+  color: var(--muted) !important;
+}
+
+.arrow {
+  color: var(--gold-light) !important;
+  font-size: 25px !important;
+}
+
+/* PROJECT SECTIONS */
+
+.ad-section {
+  padding: 55px 0 !important;
+  border-bottom: 1px solid rgba(232, 173, 53, .35) !important;
+  scroll-margin-top: 90px;
+}
+
+.ad-section h2 {
+  color: var(--gold-light) !important;
+  font-size: clamp(30px, 4vw, 42px);
+}
+
+.ad-section p {
+  color: var(--muted) !important;
+}
+
+/* PROJECT CARDS */
+
+.auto-project,
+.fmcg-project,
+.bank-project,
+.tech-project,
+.fashion-project,
+.health-project,
+.home-project,
+.corporate-project,
+.project-card {
+  background:
+    linear-gradient(145deg, #17130c, #080808) !important;
+  border: 1px solid rgba(232, 173, 53, .5) !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .45);
+  transition: .3s ease;
+}
+
+.auto-project:hover,
+.fmcg-project:hover,
+.bank-project:hover,
+.tech-project:hover,
+.fashion-project:hover,
+.health-project:hover,
+.home-project:hover,
+.corporate-project:hover,
+.project-card:hover {
+  border-color: var(--gold-light) !important;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(232, 173, 53, .16);
+}
+
+.auto-project h3,
+.fmcg-project h3,
+.bank-project h3,
+.tech-project h3,
+.fashion-project h3,
+.health-project h3,
+.home-project h3,
+.corporate-project h3 {
+  color: var(--gold-light) !important;
+}
+
+.auto-project p,
+.fmcg-project p,
+.bank-project p,
+.tech-project p,
+.fashion-project p,
+.health-project p,
+.home-project p,
+.corporate-project p {
+  color: var(--muted) !important;
+}
+
+iframe {
+  max-width: 100%;
+  border: 1px solid rgba(232, 173, 53, .3) !important;
+  border-radius: 8px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #030303 !important;
+  color: var(--gold-light) !important;
+  border-top: 1px solid rgba(232, 173, 53, .55) !important;
+  padding: 28px 7% !important;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+  main {
+    padding: 45px 5% !important;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .category {
+    padding: 22px !important;
+  }
+
+  .ad-section {
+    padding: 38px 0 !important;
+  }
+
+  header {
+    padding: 20px 5% !important;
+  }
+}
+
+
+</style>
 </body>
 </html>
